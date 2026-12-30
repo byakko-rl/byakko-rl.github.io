@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru" data-active-lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byakko Sentinel — Local-First Security Posture Auditor</title>
+  <meta name="description" content="Byakko Sentinel — 100% local, strict read-only security auditor for Linux, Windows, Android, and Android TV. Open source (GPLv3), zero telemetry." />
+  <link rel="icon" type="image/png" href="../assets/img/sentinel-logo.png" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img src="../assets/img/byakko-fox.png" alt="Byakko Mascot" />
+        <span>BYAKKO <span style="color: var(--text-muted); font-weight: 500;">/ SENTINEL</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="../">
+          <span data-lang="ru">← Все проекты</span>
+          <span data-lang="en">← All Projects</span>
+        </a>
+        <a href="#download">
+          <span data-lang="ru">Скачать</span>
+          <span data-lang="en">Download</span>
+        </a>
+        <a href="#features">
+          <span data-lang="ru">Возможности</span>
+          <span data-lang="en">Features</span>
+        </a>
+        <a href="#screenshots">
+          <span data-lang="ru">Скриншоты</span>
+          <span data-lang="en">Screenshots</span>
+        </a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="hero-emblem" src="../assets/img/sentinel-logo.png" alt="Byakko Sentinel" />
+        <div class="hero-badge">
+          <span data-lang="ru">v0.6.3 · GNU GPLv3 · Строго только чтение</span>
+          <span data-lang="en">v0.6.3 · GNU GPLv3 · Strict Read-Only</span>
+        </div>
+
+        <h1>Byakko Sentinel</h1>
+
+        <p class="lead">
+          <span data-lang="ru">
+            Локальный аудитор безопасности для Linux, Windows, Android и Android TV.
+            Показывает слабые места в настройках системы за пару секунд — ничего не ломает, ничего не меняет и не отправляет ни байта в интернет.
+          </span>
+          <span data-lang="en">
+            A 100% local security posture auditor for Linux, Windows, Android, and Android TV.
+            Surfaces misconfigurations in seconds — never modifies your system and never sends a single byte over the network.
+          </span>
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#download">
+            <span data-lang="ru">Скачать бесплатно</span>
+            <span data-lang="en">Download Free</span>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/byakko-rl/byakko-sentinel" target="_blank" rel="noopener">
+            <span data-lang="ru">Исходный код (GitHub)</span>
+            <span data-lang="en">Source Code (GitHub)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span data-lang="ru">Скачать Byakko Sentinel v0.6.3</span>
+            <span data-lang="en">Download Byakko Sentinel v0.6.3</span>
+          </h2>
+          <p>
+            <span data-lang="ru">Все официальные сборки публикуются на GitHub Releases с контрольными суммами SHA-256.</span>
+            <span data-lang="en">All official builds are published on GitHub Releases with SHA-256 checksums.</span>
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-top">
+              <h3>Linux</h3>
+              <span class="pill pill-live">.deb · .rpm · AppImage</span>
+            </div>
+            <p>
+              <span data-lang="ru">Ubuntu, Debian, Fedora, Arch и другие дистрибутивы (x86_64).</span>
+              <span data-lang="en">Ubuntu, Debian, Fedora, Arch, and other distros (x86_64).</span>
+            </p>
+            <div class="card-footer">
+              <a class="btn btn-primary" href="https://github.com/byakko-rl/byakko-sentinel/releases/latest" target="_blank" rel="noopener">
+                <span data-lang="ru">Скачать</span>
+                <span data-lang="en">Download</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <h3>Windows</h3>
+              <span class="pill pill-live">.exe</span>
+            </div>
+            <p>
+              <span data-lang="ru">Windows 10 / 11 (x64). Проверки Defender, HVCI, TPM 2.0, SMBv1, RDP и др.</span>
+              <span data-lang="en">Windows 10 / 11 (x64). Audits Defender, HVCI, TPM 2.0, SMBv1, RDP, and more.</span>
+            </p>
+            <div class="card-footer">
+              <a class="btn btn-primary" href="https://github.com/byakko-rl/byakko-sentinel/releases/latest" target="_blank" rel="noopener">
+                <span data-lang="ru">Скачать</span>
+                <span data-lang="en">Download</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <h3>Android &amp; TV</h3>
+              <span class="pill pill-live">.apk</span>
+            </div>
+            <p>
+              <span data-lang="ru">Android 8+ и Android TV (управление пультом D-pad). Универсальный подписанный APK.</span>
+              <span data-lang="en">Android 8+ and Android TV (D-pad remote navigation). Signed universal APK.</span>
+            </p>
+            <div class="card-footer">
+              <a class="btn btn-primary" href="https://github.com/byakko-rl/byakko-sentinel/releases/latest" target="_blank" rel="noopener">
+                <span data-lang="ru">Скачать APK</span>
+                <span data-lang="en">Download APK</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <h3>RuStore</h3>
+              <span class="pill pill-soon">
+                <span data-lang="ru">На модерации</span>
+                <span data-lang="en">Under Review</span>
+              </span>
+            </div>
+            <p>
+              <span data-lang="ru">Официальная публикация для смартфонов и Android TV появится здесь сразу после проверки.</span>
+              <span data-lang="en">Official store listing for phones and Android TV will appear here once review completes.</span>
+            </p>
+            <div class="card-footer">
+              <span class="btn btn-disabled">
+                <span data-lang="ru">Скоро в RuStore</span>
+                <span data-lang="en">Coming to RuStore</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span data-lang="ru">Что умеет Byakko Sentinel</span>
+            <span data-lang="en">What Byakko Sentinel Audits</span>
+          </h2>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Брандмауэр и сеть</span>
+              <span data-lang="en">Firewall &amp; Network</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Статус UFW / firewalld / nftables / Windows Firewall, открытые слушающие порты, SMBv1, Private DNS.</span>
+              <span data-lang="en">UFW / firewalld / nftables / Windows Firewall status, listening sockets, SMBv1, and Private DNS.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Удалённый доступ и SSH</span>
+              <span data-lang="en">SSH &amp; Remote Access</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Проверка входа root по SSH, входа по паролю, RDP на Windows и включённой отладки ADB на Android.</span>
+              <span data-lang="en">Audits SSH root login, password auth, Windows RDP, and enabled ADB debugging on Android.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Защита системы и патчи</span>
+              <span data-lang="en">System &amp; Patch Posture</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Актуальность обновлений и патчей безопасности, Verified Boot (AVB), TPM 2.0, HVCI, SELinux.</span>
+              <span data-lang="en">Security patch level, Android Verified Boot (AVB), TPM 2.0, HVCI, and SELinux status.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Android и Android TV</span>
+              <span data-lang="en">Android &amp; Android TV</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Поиск сторонних (sideloaded) APK, приложений с правами администратора устройства и полноценный ТВ-интерфейс под пульт.</span>
+              <span data-lang="en">Detects sideloaded APKs, Device Admin apps, and ships with full D-pad spatial navigation for TVs.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">История, сравнение и отчёты</span>
+              <span data-lang="en">History, Diff &amp; Reports</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Локальная база SQLite, сравнение двух проверок во времени и экспорт автономных отчётов в HTML и JSON на RU / EN.</span>
+              <span data-lang="en">Local SQLite history, side-by-side audit diffing, and standalone HTML / JSON report export in RU / EN.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Принятие рисков</span>
+              <span data-lang="en">Local Risk Acceptance</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Если какая-то настройка сделана осознанно (например, локальный SSH), её можно пометить как принятый риск с комментарием.</span>
+              <span data-lang="en">Mark intentional setups (like local SSH) as accepted risks with a note so they do not clutter your score.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span data-lang="ru">Скриншоты</span>
+            <span data-lang="en">Screenshots</span>
+          </h2>
+          <p>
+            <span data-lang="ru">Нажмите на любой скриншот, чтобы открыть его в полном размере.</span>
+            <span data-lang="en">Click any screenshot to view it full size.</span>
+          </p>
+        </div>
+
+        <div class="gallery-desktop">
+          <figure class="shot-card">
+            <img src="../assets/img/desktop-dashboard.png" alt="Desktop Dashboard" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">ПК (Linux / Windows) — Обзор безопасности</span>
+              <span data-lang="en">Desktop (Linux / Windows) — Security Dashboard</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="../assets/img/desktop-modules.png" alt="Desktop Audit Modules" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">ПК — Модули аудита и рекомендации</span>
+              <span data-lang="en">Desktop — Audit Modules &amp; Guidance</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="../assets/img/desktop-reports.png" alt="Desktop Reports and History" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">ПК — История проверок и экспорт отчётов</span>
+              <span data-lang="en">Desktop — Audit History &amp; Report Export</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card">
+            <img src="../assets/img/tv-dashboard.jpg" alt="Android TV Interface" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">Android TV — Интерфейс с управлением пультом</span>
+              <span data-lang="en">Android TV — D-pad Remote Interface</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-mobile">
+          <figure class="shot-card mobile-shot">
+            <img src="../assets/img/android-ru-dashboard.jpg" alt="Android Dashboard RU" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">Android (RU) — Главный экран</span>
+              <span data-lang="en">Android (RU) — Dashboard</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card mobile-shot">
+            <img src="../assets/img/android-ru-modules.jpg" alt="Android Modules RU" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">Android (RU) — Проверка модулей</span>
+              <span data-lang="en">Android (RU) — Module Audit</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card mobile-shot">
+            <img src="../assets/img/android-dashboard.png" alt="Android Dashboard EN" loading="lazy" />
+            <figcaption class="shot-caption">
+              <span data-lang="ru">Android (EN) — Английский интерфейс</span>
+              <span data-lang="en">Android (EN) — English UI</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="callout">
+          <strong>
+            <span data-lang="ru">Строгий режим «только чтение»</span>
+            <span data-lang="en">Strict Read-Only Guarantee</span>
+          </strong>
+          <p>
+            <span data-lang="ru">
+              Byakko Sentinel никогда не изменяет правила брандмауэра, конфиги SSH, системные службы или установленные пакеты.
+              Если для какой-то проверки нужны права root, программа не угадывает результат, а честно помечает её как «Неопределённо».
+              Ядро написано на Rust (Tauri 2) без единого блока <code>unsafe</code>.
+            </span>
+            <span data-lang="en">
+              Byakko Sentinel never alters firewall rules, SSH configs, system services, or installed packages.
+              When a check requires elevated privileges, it never guesses — it transparently marks the finding as Inconclusive.
+              Built with Rust (Tauri 2) with zero <code>unsafe</code> code blocks.
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span data-lang="ru">© 2026 Byakko. Код Byakko Sentinel открыт под GNU GPLv3.</span>
+        <span data-lang="en">© 2026 Byakko. Byakko Sentinel source code is licensed under GNU GPLv3.</span>
+      </div>
+      <div class="footer-links">
+        <a href="../">Byakko</a>
+        <a href="https://github.com/byakko-rl/byakko-sentinel" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/byakko-rl/byakko-sentinel/issues" target="_blank" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+</body>
+</html>

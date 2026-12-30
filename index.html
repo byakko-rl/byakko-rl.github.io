@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru" data-active-lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byakko — Open-Source Local-First Software</title>
+  <meta name="description" content="Byakko — open-source, local-first security and system tools built with transparency and respect for users." />
+  <link rel="icon" type="image/png" href="assets/img/byakko-fox.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img src="assets/img/byakko-fox.png" alt="Byakko Arctic Fox Mascot" />
+        <span>BYAKKO</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#projects">
+          <span data-lang="ru">Проекты</span>
+          <span data-lang="en">Projects</span>
+        </a>
+        <a href="#principles">
+          <span data-lang="ru">Принципы</span>
+          <span data-lang="en">Principles</span>
+        </a>
+        <a href="#contact">
+          <span data-lang="ru">Контакты</span>
+          <span data-lang="en">Contact</span>
+        </a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="hero-emblem" src="assets/img/byakko-fox.png" alt="Byakko" />
+        <div class="hero-badge">
+          <span data-lang="ru">Открытый код · 100% локально · Ноль слежки</span>
+          <span data-lang="en">Open Source · 100% Local-First · Zero Telemetry</span>
+        </div>
+
+        <h1>
+          <span data-lang="ru">Честные локальные инструменты для систем, которым можно доверять</span>
+          <span data-lang="en">Honest local-first tools for systems you can trust</span>
+        </h1>
+
+        <p class="lead">
+          <span data-lang="ru">
+            Byakko — независимая экосистема открытых программ для безопасности и работы с системой.
+            Всё работает на вашем устройстве, без облаков, аккаунтов и скрытого сбора данных.
+          </span>
+          <span data-lang="en">
+            Byakko is an independent ecosystem of open-source security and system tools.
+            Everything runs directly on your device — no clouds, no accounts, and no hidden data collection.
+          </span>
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="sentinel/">
+            <span data-lang="ru">Открыть Byakko Sentinel</span>
+            <span data-lang="en">Explore Byakko Sentinel</span>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/byakko-rl" target="_blank" rel="noopener">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span data-lang="ru">Проекты Byakko</span>
+            <span data-lang="en">Byakko Projects</span>
+          </h2>
+          <p>
+            <span data-lang="ru">Развиваем набор практичных утилит шаг за шагом — от аудита безопасности до будущих системных инструментов.</span>
+            <span data-lang="en">Building a focused set of practical utilities step by step — from security auditing to future system tools.</span>
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-featured">
+            <div class="card-top">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <img src="assets/img/sentinel-logo.png" alt="Byakko Sentinel" style="width:28px;height:28px;border-radius:6px;" />
+                <h3>Byakko Sentinel</h3>
+              </div>
+              <span class="pill pill-live">v0.6.3 · GPLv3</span>
+            </div>
+            <p>
+              <span data-lang="ru">
+                Локальный аудитор безопасности в строгом режиме «только чтение». Проверяет брандмауэр, SSH, обновления,
+                автозапуск, сетевые порты и настройки Android / Android TV — без изменений в системе и без выхода в интернет.
+              </span>
+              <span data-lang="en">
+                Strict read-only local security posture auditor. Inspects firewall, SSH, updates, startup services,
+                listening ports, and Android / Android TV security settings — without modifying your system or phoning home.
+              </span>
+            </p>
+            <div class="tag-row">
+              <span class="pill">Linux</span>
+              <span class="pill">Windows</span>
+              <span class="pill">Android</span>
+              <span class="pill">Android TV</span>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-primary" href="sentinel/">
+                <span data-lang="ru">Подробнее и скачать</span>
+                <span data-lang="en">Details &amp; Download</span>
+              </a>
+              <a class="btn btn-secondary" href="https://github.com/byakko-rl/byakko-sentinel" target="_blank" rel="noopener">
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <h3>
+                <span data-lang="ru">Экосистема Byakko</span>
+                <span data-lang="en">Byakko Ecosystem</span>
+              </h3>
+              <span class="pill pill-soon">
+                <span data-lang="ru">В разработке</span>
+                <span data-lang="en">In Progress</span>
+              </span>
+            </div>
+            <p>
+              <span data-lang="ru">
+                Byakko Sentinel — первый фундамент. В долгосрочных планах — развитие новых локальных утилит для контроля
+                и защиты устройств, которые однажды смогут объединиться в цельную независимую системную среду.
+              </span>
+              <span data-lang="en">
+                Byakko Sentinel is the first foundation. Long-term plans include new local-first utilities for device
+                control and protection, gradually growing into a cohesive independent system environment.
+              </span>
+            </p>
+            <div class="tag-row">
+              <span class="pill">Rust</span>
+              <span class="pill">Open Source</span>
+              <span class="pill">Local-First</span>
+            </div>
+            <div class="card-footer">
+              <a class="btn btn-secondary" href="https://github.com/byakko-rl/byakko-sentinel/blob/main/ROADMAP.md" target="_blank" rel="noopener">
+                <span data-lang="ru">Дорожная карта</span>
+                <span data-lang="en">Roadmap</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            <span data-lang="ru">Принципы, которые не меняются</span>
+            <span data-lang="en">Core Principles</span>
+          </h2>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <h3>
+              <span data-lang="ru">100% локально</span>
+              <span data-lang="en">100% Local-First</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Программы работают автономно на вашем устройстве. Никаких обязательных серверов и подписок на воздух.</span>
+              <span data-lang="en">Apps run offline on your own hardware. No mandatory cloud servers or artificial lock-in.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Открытый код</span>
+              <span data-lang="en">Open Source</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Исходный код открыт под GNU GPLv3 — любой может проверить, что именно делает программа.</span>
+              <span data-lang="en">Source code is open under GNU GPLv3 — anyone can audit exactly what the software does.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Ноль телеметрии</span>
+              <span data-lang="en">Zero Telemetry</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Мы не собираем аналитику, не встраиваем рекламу и не отправляем данные о вашем устройстве третьим лицам.</span>
+              <span data-lang="en">No analytics SDKs, no ads, and no device data ever leaves your machine.</span>
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>
+              <span data-lang="ru">Без обмана</span>
+              <span data-lang="en">No Dark Patterns</span>
+            </h3>
+            <p>
+              <span data-lang="ru">Честные статусы проверок, понятные объяснения простым языком и уважение к пользователю.</span>
+              <span data-lang="en">Honest check statuses, clear plain-language explanations, and respect for your time.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="callout">
+          <h3>
+            <span data-lang="ru">Обратная связь и участие</span>
+            <span data-lang="en">Feedback &amp; Community</span>
+          </h3>
+          <p>
+            <span data-lang="ru">
+              Нашли ошибку, есть идея для новой проверки или хотите предложить следующий инструмент для экосистемы Byakko?
+              Напишите нам в GitHub Issues — мы читаем каждое сообщение.
+            </span>
+            <span data-lang="en">
+              Found a bug, have an idea for a new audit check, or want to suggest the next tool in the Byakko ecosystem?
+              Open a thread on GitHub Issues — every message is read.
+            </span>
+          </p>
+          <div class="card-footer">
+            <a class="btn btn-secondary" href="https://github.com/byakko-rl/byakko-sentinel/issues" target="_blank" rel="noopener">
+              GitHub Issues
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/byakko-rl" target="_blank" rel="noopener">
+              github.com/byakko-rl
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span data-lang="ru">© 2026 Byakko. Код открыт под лицензией GNU GPLv3. Название Byakko и символ Арктической Лисы защищены.</span>
+        <span data-lang="en">© 2026 Byakko. Source code under GNU GPLv3. The Byakko name and Arctic Fox emblem are All Rights Reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="sentinel/">Byakko Sentinel</a>
+        <a href="https://github.com/byakko-rl" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
