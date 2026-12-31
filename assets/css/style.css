@@ -93,7 +93,7 @@ img {
 .brand img {
   width: 34px;
   height: 34px;
-  border-radius: 8px;
+  object-fit: contain;
 }
 
 .nav {
@@ -146,14 +146,10 @@ img {
 }
 
 .hero-emblem {
-  width: 88px;
-  height: 88px;
+  width: 128px;
+  height: 128px;
   margin: 0 auto 24px;
-  border-radius: 22px;
-  border: 1px solid var(--border);
-  background: var(--bg-elevated);
-  padding: 6px;
-  box-shadow: var(--shadow);
+  object-fit: contain;
 }
 
 .hero-badge {
