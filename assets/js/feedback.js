@@ -11,6 +11,11 @@
     const osSelect = document.getElementById("fb-os");
     const versionInput = document.getElementById("fb-version");
     const messageInput = document.getElementById("fb-message");
+    const logsGroup = document.getElementById("fb-logs-group");
+    const logsInput = document.getElementById("fb-logs");
+    const logFileInput = document.getElementById("fb-log-file");
+    const logFileName = document.getElementById("fb-log-file-name");
+    const logClearBtn = document.getElementById("fb-log-clear");
     const contactInput = document.getElementById("fb-contact");
     const submitBtn = document.getElementById("fb-submit");
     const statusBox = document.getElementById("fb-status");
@@ -24,6 +29,9 @@
       typeButtons.forEach((b) => {
         b.classList.toggle("active", b.dataset.typeValue === val);
       });
+      if (logsGroup) {
+        logsGroup.style.display = val === "bug" ? "flex" : "none";
+      }
       updatePlaceholders();
     }
 
@@ -59,6 +67,52 @@
           lang === "en"
             ? "Email or @telegram (optional)"
             : "Почта или @telegram (необязательно)";
+      }
+      if (logsInput) {
+        logsInput.placeholder =
+          lang === "en"
+            ? "Or paste log text here directly (optional)..."
+            : "Или вставьте текст лога сюда вручную (необязательно)...";
+      }
+    }
+
+    // Read local .txt / .log file directly into the logs textarea (works on free Web3Forms)
+    if (logFileInput && logsInput) {
+      const MAX_LOG_CHARS = 18000;
+
+      logFileInput.addEventListener("change", async () => {
+        const file = logFileInput.files && logFileInput.files[0];
+        if (!file) return;
+        try {
+          let text = await file.text();
+          let truncatedNote = "";
+          if (text.length > MAX_LOG_CHARS) {
+            text =
+              "...[truncated to last " +
+              MAX_LOG_CHARS +
+              " chars]...\n" +
+              text.slice(-MAX_LOG_CHARS);
+            truncatedNote = getLang() === "en" ? " (trimmed to tail)" : " (обрезано до конца лога)";
+          }
+          logsInput.value = text;
+          const kb = Math.max(0.1, file.size / 1024).toFixed(1);
+          if (logFileName) logFileName.textContent = `${file.name} (${kb} KB)${truncatedNote}`;
+          if (logClearBtn) logClearBtn.style.display = "inline-block";
+        } catch (_) {
+          if (logFileName) {
+            logFileName.textContent =
+              getLang() === "en" ? "Could not read file" : "Не удалось прочитать файл";
+          }
+        }
+      });
+
+      if (logClearBtn) {
+        logClearBtn.addEventListener("click", () => {
+          logFileInput.value = "";
+          logsInput.value = "";
+          if (logFileName) logFileName.textContent = "";
+          logClearBtn.style.display = "none";
+        });
       }
     }
 
@@ -145,6 +199,10 @@
       };
       if (osVal) payload.platform = osVal;
       if (verVal) payload.version = verVal;
+      const logsVal = logsInput ? logsInput.value.trim() : "";
+      if (typeVal === "bug" && logsVal) {
+        payload.diagnostic_logs = logsVal.slice(-18000);
+      }
 
       submitBtn.disabled = true;
       submitBtn.classList.add("btn-disabled");
@@ -162,6 +220,8 @@
 
         if (res.ok && data.success) {
           form.reset();
+          if (logFileName) logFileName.textContent = "";
+          if (logClearBtn) logClearBtn.style.display = "none";
           setType(typeVal);
           if (versionInput && pVer) versionInput.value = pVer.slice(0, 32);
           showStatus(

@@ -6,9 +6,9 @@
   <title>Byakko Sentinel — Bug Report &amp; Feature Request</title>
   <meta name="description" content="Report a bug or suggest a feature for Byakko Sentinel without creating an account." />
   <link rel="icon" type="image/png" href="../../assets/img/sentinel-logo.png" />
-  <link rel="stylesheet" href="../../assets/css/style.css?v=3" />
+  <link rel="stylesheet" href="../../assets/css/style.css?v=4" />
   <script src="../../assets/js/i18n.js" defer></script>
-  <script src="../../assets/js/feedback.js" defer></script>
+  <script src="../../assets/js/feedback.js?v=2" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -102,6 +102,30 @@
               <span data-lang="en">Details</span>
             </label>
             <textarea id="fb-message" name="message" class="form-input form-textarea" rows="6" required></textarea>
+          </div>
+
+          <div id="fb-logs-group" class="form-group">
+            <label class="form-label" for="fb-logs">
+              <span data-lang="ru">Логи диагностики (.txt, необязательно)</span>
+              <span data-lang="en">Diagnostic Logs (.txt, optional)</span>
+            </label>
+            <div class="log-upload-row">
+              <label class="btn btn-secondary btn-sm" for="fb-log-file" style="cursor:pointer;">
+                <span data-lang="ru">Выбрать .txt файл</span>
+                <span data-lang="en">Choose .txt file</span>
+              </label>
+              <input id="fb-log-file" type="file" accept=".txt,.log,text/plain" style="display:none;" />
+              <span id="fb-log-file-name" class="form-hint"></span>
+              <button id="fb-log-clear" type="button" class="btn-link" style="display:none;">
+                <span data-lang="ru">Очистить</span>
+                <span data-lang="en">Clear</span>
+              </button>
+            </div>
+            <textarea id="fb-logs" name="diagnostic_logs" class="form-input form-textarea form-logs" rows="4"></textarea>
+            <small class="form-hint">
+              <span data-lang="ru">В Byakko Sentinel: «Отчёты и история» → «Выгрузить логи (.txt)». Файл читается локально, вы можете просмотреть текст перед отправкой.</span>
+              <span data-lang="en">In Byakko Sentinel: “Reports &amp; History” → “Export Logs (.txt)”. The file is read locally so you can review its contents before sending.</span>
+            </small>
           </div>
 
           <div class="form-group">
