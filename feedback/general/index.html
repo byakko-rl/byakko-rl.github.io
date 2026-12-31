@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru" data-active-lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byakko — General Feedback &amp; Ideas</title>
+  <meta name="description" content="Suggest an idea for the Byakko ecosystem or report an issue on the website." />
+  <link rel="icon" type="image/png" href="../../assets/img/byakko-fox.png?v=2" />
+  <link rel="stylesheet" href="../../assets/css/style.css?v=3" />
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/feedback.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/img/byakko-fox.png?v=2" alt="Byakko Mascot" />
+        <span>BYAKKO <span style="color: var(--text-muted); font-weight: 500;">/ FEEDBACK</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="../">
+          <span data-lang="ru">← Все проекты</span>
+          <span data-lang="en">← All Projects</span>
+        </a>
+        <a href="../../sentinel/">Byakko Sentinel</a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 44px;">
+      <div class="container" style="max-width: 720px;">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+          <img src="../../assets/img/byakko-fox.png?v=2" alt="Byakko" style="width:48px;height:48px;object-fit:contain;" />
+          <div>
+            <h1 style="margin:0;font-size:1.75rem;line-height:1.2;">
+              <span data-lang="ru">Сайт и экосистема Byakko</span>
+              <span data-lang="en">Byakko Site &amp; Ecosystem</span>
+            </h1>
+            <p style="margin:4px 0 0;color:var(--text-muted);font-size:0.95rem;">
+              <span data-lang="ru">Идеи новых проектов, отзывы и ошибки на сайте</span>
+              <span data-lang="en">Ideas for future tools, general feedback, or website issues</span>
+            </p>
+          </div>
+        </div>
+
+        <form id="byakko-feedback-form" class="card form-card" data-project="Byakko Ecosystem" novalidate>
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
+          <input type="hidden" id="fb-type" name="type" value="idea" />
+
+          <div class="form-group">
+            <label class="form-label">
+              <span data-lang="ru">Тип обращения</span>
+              <span data-lang="en">Category</span>
+            </label>
+            <div class="type-toggle">
+              <button type="button" class="type-btn active" data-type-value="idea">
+                <span data-lang="ru">Предложить идею</span>
+                <span data-lang="en">Suggest an Idea</span>
+              </button>
+              <button type="button" class="type-btn" data-type-value="bug">
+                <span data-lang="ru">Ошибка на сайте</span>
+                <span data-lang="en">Website Issue</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fb-message">
+              <span data-lang="ru">Сообщение</span>
+              <span data-lang="en">Message</span>
+            </label>
+            <textarea id="fb-message" name="message" class="form-input form-textarea" rows="6" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="fb-contact">
+              <span data-lang="ru">Контакт для ответа (необязательно)</span>
+              <span data-lang="en">Contact for reply (optional)</span>
+            </label>
+            <input id="fb-contact" name="contact" type="text" class="form-input" maxlength="120" />
+            <small class="form-hint">
+              <span data-lang="ru">Оставьте пустым, если хотите отправить полностью анонимно.</span>
+              <span data-lang="en">Leave blank to submit completely anonymously.</span>
+            </small>
+          </div>
+
+          <div id="fb-status" class="form-status" role="status" aria-live="polite"></div>
+
+          <div class="card-footer" style="padding-top: 4px;">
+            <button id="fb-submit" type="submit" class="btn btn-primary">
+              <span data-lang="ru">Отправить</span>
+              <span data-lang="en">Send Feedback</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Byakko</div>
+      <div class="footer-links">
+        <a href="../">
+          <span data-lang="ru">Выбор проекта</span>
+          <span data-lang="en">Choose Project</span>
+        </a>
+        <a href="../../">Byakko</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
