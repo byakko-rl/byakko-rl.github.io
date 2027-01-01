@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru" data-active-lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Byakko — Support Open-Source Development</title>
+  <meta name="description" content="Support independent open-source development of Byakko Sentinel and the Byakko ecosystem via Boosty or crypto (ETH / USDT / USDC)." />
+  <link rel="icon" type="image/png" href="../assets/img/byakko-fox.png?v=2" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=5" />
+  <script src="../assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="../" style="display:inline-flex;align-items:center;gap:12px;color:var(--text);">
+          <img src="../assets/img/byakko-fox.png?v=2" alt="Byakko Mascot" />
+          <span>BYAKKO</span>
+        </a>
+        <span style="color:var(--accent);font-weight:600;">/ SUPPORT</span>
+      </div>
+
+      <nav class="nav">
+        <a href="../">
+          <span data-lang="ru">← Главная</span>
+          <span data-lang="en">← Home</span>
+        </a>
+        <a href="../sentinel/">Byakko Sentinel</a>
+        <a href="../feedback/">
+          <span data-lang="ru">Обратная связь</span>
+          <span data-lang="en">Feedback</span>
+        </a>
+      </nav>
+
+      <div class="lang-switch" aria-label="Language">
+        <button class="lang-btn active" type="button" data-set-lang="ru">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="padding-bottom: 32px;">
+      <div class="container">
+        <img class="hero-emblem" src="../assets/img/byakko-fox.png?v=2" alt="Byakko" style="width: 104px; height: 104px;" />
+        <div class="hero-badge">
+          <span data-lang="ru">Без рекламы · Без подписок на воздух · 100% добровольно</span>
+          <span data-lang="en">No Ads · No Paywalls · 100% Voluntary</span>
+        </div>
+
+        <h1>
+          <span data-lang="ru">Поддержать развитие Byakko</span>
+          <span data-lang="en">Support Byakko Development</span>
+        </h1>
+
+        <p class="lead">
+          <span data-lang="ru">
+            Byakko Sentinel и будущие инструменты экосистемы Byakko бесплатны, с открытым кодом (GPLv3), без рекламы и телеметрии.
+            Если программа помогла вам или сэкономила время — вы можете поддержать независимую разработку.
+          </span>
+          <span data-lang="en">
+            Byakko Sentinel and upcoming Byakko tools are free, open-source (GPLv3), ad-free, and zero-telemetry.
+            If our software helped you or saved you time, you can support independent development.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card card-featured">
+            <div class="card-top">
+              <h3>Boosty</h3>
+              <span class="pill pill-live">
+                <span data-lang="ru">Карты РФ · СБП · Донат</span>
+                <span data-lang="en">Card · One-Time &amp; Monthly</span>
+              </span>
+            </div>
+            <p>
+              <span data-lang="ru">
+                Самый удобный способ поддержать разовым донатом «на кофе» или небольшой ежемесячной подпиской.
+              </span>
+              <span data-lang="en">
+                Easy one-time tip or small monthly support tier for the Byakko ecosystem.
+              </span>
+            </p>
+            <div class="card-footer">
+              <a class="btn btn-primary" href="https://boosty.to/byakko.rl" target="_blank" rel="noopener">
+                <span data-lang="ru">Перейти на Boosty →</span>
+                <span data-lang="en">Open Boosty →</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <h3>
+                <span data-lang="ru">Криптовалюта (EVM)</span>
+                <span data-lang="en">Crypto (EVM)</span>
+              </h3>
+              <span class="pill pill-soon">ETH · USDT · USDC</span>
+            </div>
+            <p>
+              <span data-lang="ru">
+                Один адрес для сетей <strong>Ethereum</strong>, <strong>Arbitrum</strong>, <strong>Polygon</strong>, <strong>Base</strong> и <strong>BNB Chain</strong>. Без посредников и ограничений по странам.
+              </span>
+              <span data-lang="en">
+                Single address for <strong>Ethereum</strong>, <strong>Arbitrum</strong>, <strong>Polygon</strong>, <strong>Base</strong>, and <strong>BNB Chain</strong>. Direct, borderless, zero middlemen.
+              </span>
+            </p>
+            <div class="wallet-box">
+              <code id="evm-address">0x633EE50577A4954a72388D4675A90DfF9FBEd82A</code>
+            </div>
+            <div class="card-footer">
+              <button id="copy-evm-btn" type="button" class="btn btn-secondary">
+                <span data-lang="ru">Скопировать адрес</span>
+                <span data-lang="en">Copy Address</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-top: 28px;">
+          <strong>
+            <span data-lang="ru">Как ещё можно помочь (бесплатно)</span>
+            <span data-lang="en">Other Ways to Help (Free)</span>
+          </strong>
+          <p style="margin: 0; color: var(--text-muted);">
+            <span data-lang="ru">
+              Поставьте звезду на <a href="https://github.com/byakko-rl/byakko-sentinel" target="_blank" rel="noopener">GitHub</a>,
+              поделитесь ссылкой с друзьями или <a href="../feedback/">сообщите о найденной ошибке / идее</a> — для независимого проекта это так же ценно, как и финансовая поддержка.
+            </span>
+            <span data-lang="en">
+              Star the repo on <a href="https://github.com/byakko-rl/byakko-sentinel" target="_blank" rel="noopener">GitHub</a>,
+              share the project with friends, or <a href="../feedback/">report a bug or suggest a feature</a> — for an independent project, community feedback is just as valuable.
+            </span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Byakko</div>
+      <div class="footer-links">
+        <a href="../">Byakko</a>
+        <a href="../sentinel/">Byakko Sentinel</a>
+        <a href="../feedback/">
+          <span data-lang="ru">Обратная связь</span>
+          <span data-lang="en">Feedback</span>
+        </a>
+        <a href="https://github.com/byakko-rl" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("copy-evm-btn");
+      const addr = document.getElementById("evm-address");
+      if (!btn || !addr) return;
+      btn.addEventListener("click", async () => {
+        const text = addr.textContent.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch (_) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        }
+        const isEn = document.documentElement.getAttribute("data-active-lang") === "en";
+        const origHtml = btn.innerHTML;
+        btn.textContent = isEn ? "Copied ✓" : "Скопировано ✓";
+        btn.classList.add("btn-primary");
+        btn.classList.remove("btn-secondary");
+        setTimeout(() => {
+          btn.innerHTML = origHtml;
+          btn.classList.remove("btn-primary");
+          btn.classList.add("btn-secondary");
+        }, 2000);
+      });
+    })();
+  </script>
+</body>
+</html>
